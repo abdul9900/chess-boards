@@ -12,6 +12,7 @@ Interactive boards for practicing chess openings.
 | [Against the London](https://abdul9900.github.io/chess-boards/london-as-black/) | Black | abdul99004 |
 | [Fritz Variation](https://abdul9900.github.io/chess-boards/fritz-variation/) | Black | abdul99004 |
 | [Stafford Gambit](https://abdul9900.github.io/chess-boards/stafford-gambit/) | Black | abdul99004 (not from its games) |
+| [1.e4](https://abdul9900.github.io/chess-boards/e4-as-white/) | White | rasheed2732 |
 | [Scandinavian](https://abdul9900.github.io/chess-boards/scandinavian-as-white/) | White | rasheed2732 |
 | [Scotch](https://abdul9900.github.io/chess-boards/scotch-as-white/) | White | rasheed2732 |
 <!-- /boards -->
